@@ -1,0 +1,26 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: url("readytofuck.jpg")center/cover no-repeat;
+}
+ 
+
+@media (max-width: 1280px) {
+    body {
+        background: url("vana.webp")center/cover no-repeat;
+    }
+}
+ 
+
+@media (max-width: 640px) {
+    body {
+        background: url("badbitch.jpg") center/cover no-repeat;
+    }
+}
+
+
+
+
+
+
